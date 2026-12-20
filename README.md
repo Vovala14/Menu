@@ -1,6 +1,6 @@
 # Leprechaun Café Menu
 
-Food and drinks menu in English, Russian, French and Ukrainian.
+Food and drinks menu in English, Russian, French, Ukrainian, Portuguese and Spanish.
 
 Live website: https://vovala14.github.io/Menu/
 
